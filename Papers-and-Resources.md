@@ -1,3 +1,5 @@
+Link to lit review google doc: INSERT
+
 Papers:
 
 [Dota 2 with Large Scale Deep Reinforcement Learning](https://cdn.openai.com/dota-2.pdf)
