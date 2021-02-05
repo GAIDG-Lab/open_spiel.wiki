@@ -1,4 +1,4 @@
-Link to lit review google doc: INSERT
+[Link to lit review google doc](https://docs.google.com/document/d/1AmMTW2UsYnblVCQJZp0UceeoiArFvff0FMeo7XCz73U/edit#)
 
 Papers:
 
