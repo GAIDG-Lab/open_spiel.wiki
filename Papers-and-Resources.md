@@ -22,3 +22,11 @@ Other:
 [OpenSpiel Repo](https://github.com/deepmind/open_spiel)
 
 [Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
+
+Resources:
+
+[ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
+
+[Sutton's RL](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiT47KfyN_uAhXFHDQIHdQjBzMQFjAAegQIAhAC&url=https%3A%2F%2Fweb.stanford.edu%2Fclass%2Fpsych209%2FReadings%2FSuttonBartoIPRLBook2ndEd.pdf&usg=AOvVaw3bKK-Y_1kf6XQVwR-UYrBY)
+
+AI A modern approach
