@@ -20,3 +20,5 @@ Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
 Other:
 
 [OpenSpiel Repo](https://github.com/deepmind/open_spiel)
+
+[Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
