@@ -6,9 +6,6 @@ Papers:
 
 [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/pdf/1712.01815.pdf) - AlphaZero
 
-[A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play
-](https://science.sciencemag.org/content/362/6419/1140)
-
 [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/pdf/1911.08265.pdf) - MuZero
 
 Articles:
