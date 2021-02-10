@@ -19,3 +19,7 @@ Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
 [TD3: Learning To Run With AI](https://towardsdatascience.com/td3-learning-to-run-with-ai-40dfc512f93)
 
 [AI and Compute](https://openai.com/blog/ai-and-compute/)
+
+Other:
+
+[OpenSpiel Repo](https://github.com/deepmind/open_spiel)
