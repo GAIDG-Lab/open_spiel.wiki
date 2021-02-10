@@ -1,12 +1,21 @@
 [Link to lit review google doc](https://docs.google.com/document/d/1AmMTW2UsYnblVCQJZp0UceeoiArFvff0FMeo7XCz73U/edit#)
 
-Papers:
+Papers - These are elaborated upon in the lit review google doc:
 
 [Dota 2 with Large Scale Deep Reinforcement Learning](https://cdn.openai.com/dota-2.pdf)
 
 [Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/pdf/1712.01815.pdf) - AlphaZero
 
 [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/pdf/1911.08265.pdf) - MuZero
+
+Resources - to be summarized:
+
+[ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
+
+[Sutton's RL](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiT47KfyN_uAhXFHDQIHdQjBzMQFjAAegQIAhAC&url=https%3A%2F%2Fweb.stanford.edu%2Fclass%2Fpsych209%2FReadings%2FSuttonBartoIPRLBook2ndEd.pdf&usg=AOvVaw3bKK-Y_1kf6XQVwR-UYrBY)
+
+AI A modern approach
+
 
 Articles:
 
@@ -22,11 +31,3 @@ Other:
 [OpenSpiel Repo](https://github.com/deepmind/open_spiel)
 
 [Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
-
-Resources:
-
-[ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
-
-[Sutton's RL](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiT47KfyN_uAhXFHDQIHdQjBzMQFjAAegQIAhAC&url=https%3A%2F%2Fweb.stanford.edu%2Fclass%2Fpsych209%2FReadings%2FSuttonBartoIPRLBook2ndEd.pdf&usg=AOvVaw3bKK-Y_1kf6XQVwR-UYrBY)
-
-AI A modern approach
