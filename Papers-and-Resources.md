@@ -34,3 +34,7 @@ Other:
 [OpenSpiel Repo](https://github.com/deepmind/open_spiel)
 
 [Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
+
+
+new:
+https://arxiv.org/pdf/2004.09468.pdf 
