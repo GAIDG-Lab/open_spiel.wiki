@@ -10,6 +10,8 @@ Papers - These are elaborated upon in the lit review google doc:
 
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwibmsuQopHvAhWJuJ4KHY8LBksQFjAAegQIAxAD&url=https%3A%2F%2Fproject.dke.maastrichtuniversity.nl%2Fgames%2Ffiles%2Fmsc%2FHensgens_thesis.pdf&usg=AOvVaw3TQ66VGjRTJ_bKmb4rBwoj
 
+https://webdocs.cs.ualberta.ca/~mmueller/ps/GVanEyck-MoveGroups-Final.pdf
+
 Resources - to be summarized:
 
 [ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
