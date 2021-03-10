@@ -38,5 +38,4 @@ Other:
 [Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
 
 
-new:
-https://arxiv.org/pdf/2004.09468.pdf 
+[Real World Games Look Like Spinning Tops](https://arxiv.org/pdf/2004.09468.pdf)
