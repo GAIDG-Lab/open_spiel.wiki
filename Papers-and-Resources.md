@@ -12,6 +12,8 @@ Papers - [Link to lit review google doc](https://docs.google.com/document/d/1AmM
 
 [Revisiting Move Groups in Monte Carlo TreeSearch](https://webdocs.cs.ualberta.ca/~mmueller/ps/GVanEyck-MoveGroups-Final.pdf)
 
+[Understanding Human Impressions of Artificial Intelligence](https://psyarxiv.com/5ursp)
+
 Resources - to be summarized:
 
 [ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
