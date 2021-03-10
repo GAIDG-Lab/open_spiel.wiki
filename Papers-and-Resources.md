@@ -1,6 +1,6 @@
-[Link to lit review google doc](https://docs.google.com/document/d/1AmMTW2UsYnblVCQJZp0UceeoiArFvff0FMeo7XCz73U/edit#)
+[OpenSpiel Repo](https://github.com/deepmind/open_spiel)
 
-Papers - These are elaborated upon in the lit review google doc:
+Papers - [Link to lit review google doc](https://docs.google.com/document/d/1AmMTW2UsYnblVCQJZp0UceeoiArFvff0FMeo7XCz73U/edit#)
 
 [Dota 2 with Large Scale Deep Reinforcement Learning](https://cdn.openai.com/dota-2.pdf)
 
@@ -18,11 +18,12 @@ Resources - to be summarized:
 
 [Sutton's RL](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiT47KfyN_uAhXFHDQIHdQjBzMQFjAAegQIAhAC&url=https%3A%2F%2Fweb.stanford.edu%2Fclass%2Fpsych209%2FReadings%2FSuttonBartoIPRLBook2ndEd.pdf&usg=AOvVaw3bKK-Y_1kf6XQVwR-UYrBY)
 
-AI A modern approach
+AI A modern approach - RL and MDP chapters
 
-[Multi-Agent Deep Reinforcement Learning in 13 Lines of Code Using PettingZoo](https://towardsdatascience.com/multi-agent-deep-reinforcement-learning-in-15-lines-of-code-using-pettingzoo-e0b963c0820b)
 
 Articles:
+
+[Multi-Agent Deep Reinforcement Learning in 13 Lines of Code Using PettingZoo](https://towardsdatascience.com/multi-agent-deep-reinforcement-learning-in-15-lines-of-code-using-pettingzoo-e0b963c0820b)
 
 [Emergent Tool Use from
 Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
@@ -31,11 +32,8 @@ Multi-Agent Interaction](https://openai.com/blog/emergent-tool-use/)
 
 [AI and Compute](https://openai.com/blog/ai-and-compute/)
 
-Other:
-
-[OpenSpiel Repo](https://github.com/deepmind/open_spiel)
+Misc:
 
 [Deep Integration of Physical Humanoid Control and Crowd Navigation ](https://people.eecs.berkeley.edu/~gberseth/deep-integration-of-physical-humanoid-control-and-crowd-navigation.html)
-
 
 [Real World Games Look Like Spinning Tops](https://arxiv.org/pdf/2004.09468.pdf)
