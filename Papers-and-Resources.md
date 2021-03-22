@@ -14,6 +14,8 @@ Papers - [Link to lit review google doc](https://docs.google.com/document/d/1AmM
 
 [Understanding Human Impressions of Artificial Intelligence](https://psyarxiv.com/5ursp)
 
+[Why does hierarchy work so well in Reinforcement Learning?](https://arxiv.org/pdf/1909.10618.pdf)
+
 Resources - to be summarized:
 
 [ml-summary](https://github.com/eugeneyan/applied-ml#reinforcement-learning)
